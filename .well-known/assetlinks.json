@@ -1,0 +1,23 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jaswantk917.prokey",
+      "sha256_cert_fingerprints": [
+        "6C:DD:3F:3B:21:0C:68:B0:7B:4A:99:7A:55:E4:F9:86:C3:7F:B1:01:D5:4E:8A:B6:39:6C:E7:EB:F8:B7:95:A3",
+        "B8:CE:FF:6D:5E:7D:A8:F7:40:90:74:4B:8C:8D:57:FE:FF:69:59:4D:F5:8E:82:5C:BF:FC:7D:59:CB:58:CD:4E"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jaswantk917.tankeshwar",
+      "sha256_cert_fingerprints": [
+        "FF:0E:BF:C1:24:5D:60:E4:A6:57:A0:38:43:33:9C:10:36:9B:E5:D4:26:36:28:5B:FE:A9:A5:15:66:D9:52:14"
+      ]
+    }
+  }
+]
