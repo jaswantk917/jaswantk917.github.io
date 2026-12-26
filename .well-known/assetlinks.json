@@ -31,5 +31,15 @@
         "85:24:F4:96:24:22:06:D1:C7:C7:E0:7D:08:5D:89:6A:3E:D3:B0:93:AB:69:D7:18:DA:2C:BB:A2:E9:AC:E4:AF"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jaswantk917.samachaar",
+      "sha256_cert_fingerprints": [
+        "E6:74:57:34:9D:63:7F:EB:8E:B6:F6:6E:55:65:67:64:BC:D5:A7:72:A5:FC:7B:7A:0A:A1:F1:EA:8F:EB:39:E5"
+      ]
+    }
   }
 ]
